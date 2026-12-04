@@ -1,67 +1,117 @@
-# 🚀 Portfólio Full Stack - André Waldige
+# AW TECHNOLOGY — Portfólio de Desenvolvimento
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Vercel](https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
 
-Bem-vindo ao meu laboratório de projetos! Este repositório contém o código-fonte do meu portfólio profissional, desenvolvido para apresentar minhas habilidades em desenvolvimento Full Stack, automação de processos e design de interfaces modernas.
+Portfólio profissional de **André Waldige**, desenvolvido para apresentar projetos demonstrativos, soluções web, sistemas de gestão e experiências em desenvolvimento de software.
 
-🌐 **Veja o site no ar:** [https://andre-waldige.vercel.app](https://andre-waldige.vercel.app)
+O projeto reúne uma apresentação profissional, serviços, conhecimentos técnicos e uma galeria de projetos, com foco em organização, identidade visual, navegação e experiência responsiva.
 
----
-
-## 🛠️ Tecnologias Utilizadas
-
-O projeto foi construído com foco em performance, SEO e experiência do usuário (UX), utilizando:
-
-- **Frontend:** HTML5 Semântico, CSS3 Moderno (Flexbox/Grid), JavaScript Vanilla.
-- **Backend & Database:** Node.js, PHP, MySQL, MongoDB.
-- **Deploy & Analytics:** Vercel & Vercel Insights.
-- **Design:** Inter Fonts, FontAwesome, Design Responsivo (Mobile First).
+🌐 **Acesse o portfólio:**
+https://andre-waldige.vercel.app/
 
 ---
 
-## 📂 Estrutura do Projeto
+## Sobre o projeto
 
-- `index.html`: Página principal com resumo profissional, serviços e stack técnica.
-- `projetos.html`: Galeria completa e detalhada com todos os sistemas desenvolvidos.
-- `css/style.css`: Estilização centralizada, animações e variáveis de design.
-- `img/`: Assets visuais, ícones, favicons e o `banner-share.jpg` para redes sociais.
-- `manifest.json`: Configurações de PWA (Progressive Web App).
+O site foi desenvolvido para apresentar o trabalho da **AW TECHNOLOGY**, reunindo projetos próprios e demonstrações de soluções que exploram diferentes possibilidades do desenvolvimento web.
 
----
+A proposta é oferecer uma visão organizada das aplicações, suas funcionalidades, tecnologias e interfaces, sem confundir projetos demonstrativos com sistemas implantados em clientes.
 
-## 🌟 Projetos em Destaque
+## Estrutura do portfólio
 
-Alguns dos sistemas que você encontrará detalhados no portfólio:
+### Página principal — `index.html`
 
-1. **Gerador de Contratos:** Automação de documentos jurídicos com preenchimento dinâmico.
-2. **AutoManagerPro:** Sistema de gestão robusto integrado com MySQL para controle de frotas/veículos.
-3. **TaskPad Kanban:** Gerenciador de tarefas interativo com persistência de dados.
-4. **Streaming de Desenhos:** Aplicação moderna construída com Node.js e Express.
-5. **Calculadora Fiscal:** Ferramenta complexa para cálculo de tributos (INSS/IRRF) atualizados.
-6. **Sistema BiblioTech:** Painel administrativo para controle de acervos bibliográficos.
+Apresenta:
 
----
+- Identidade visual da AW TECHNOLOGY.
+- Apresentação profissional.
+- Sobre e formação.
+- Serviços de desenvolvimento.
+- Seis projetos em destaque.
+- Especialidades técnicas.
+- Formulário e canais de contato.
 
-## 🚀 Como rodar o projeto localmente
+### Galeria de projetos — `projetos.html`
+
+Reúne 27 projetos demonstrativos, organizados por categorias, com recursos de:
+
+- Pesquisa de projetos.
+- Filtros por categoria.
+- Cards com descrições e tecnologias.
+- Acesso às demonstrações e repositórios disponíveis.
+
+## Tecnologias do portfólio
+
+| Tecnologia | Utilização |
+|---|---|
+| HTML5 | Estrutura e organização do conteúdo |
+| CSS3 | Identidade visual, layouts e responsividade |
+| JavaScript | Interações, filtros e funcionalidades da interface |
+| Font Awesome | Ícones da interface |
+| Vercel | Hospedagem e publicação |
+
+Os projetos apresentados na galeria podem utilizar outras tecnologias, como PHP, Node.js, bancos de dados e diferentes ferramentas de desenvolvimento.
+
+## Design e experiência
+
+O redesign do portfólio busca uma apresentação mais profissional e consistente, contemplando:
+
+- Identidade visual em tons escuros, verde esmeralda e ciano.
+- Hierarquia visual e organização das informações.
+- Componentes e cards padronizados.
+- Layout adaptável a diferentes tamanhos de tela.
+- Navegação mobile com menu próprio.
+- Organização visual da galeria de projetos.
+
+## Estrutura de arquivos
+
+```text
+andre-waldige-portfolio/
+├── index.html
+├── projetos.html
+├── css/
+│   └── style.css
+├── img/
+├── manifest.json
+└── README.md
+```
+
+## Executar localmente
 
 1. Clone o repositório:
- git clone (https://github.com/awaldige/andre-waldige-portfolio.git) 
- 
-3. Navegue até a pasta do projeto. 
 
-4. Abra o arquivo index.html no seu navegador ou utilize a extensão Live Server do VS Code para uma melhor experiência.
-   
-✉️ Contato
-Estou aberto a novas oportunidades, colaborações e desafios técnicos:
+```bash
+git clone https://github.com/awaldige/andre-waldige-portfolio.git
+```
 
-LinkedIn: [André Waldige](https://www.linkedin.com/in/awaldige780606/)
+2. Entre na pasta:
 
-GitHub: https://github.com/awaldige
+```bash
+cd andre-waldige-portfolio
+```
 
-Developed with ☕ and ❤️ by André Waldige.   
+3. Abra o projeto no VS Code.
+
+4. Execute o `index.html` utilizando a extensão Live Server ou outro servidor HTTP local.
+
+Não é necessário instalar dependências para executar a versão estática do portfólio.
+
+## Objetivo
+
+Este repositório tem finalidade de apresentação profissional e demonstração de projetos. As funcionalidades, integrações e ambientes de acesso devem ser considerados conforme as informações de cada projeto.
+
+## Contato
+
+**André Waldige — AW TECHNOLOGY**
+
+- Portfólio: https://andre-waldige.vercel.app/
+- GitHub: https://github.com/awaldige
+- LinkedIn: https://www.linkedin.com/in/awaldige780606/
+- Instagram: https://www.instagram.com/awtechnologybr/
+
+---
+
+Desenvolvido por **André Waldige** — AW TECHNOLOGY.
